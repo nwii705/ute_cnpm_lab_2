@@ -1,0 +1,30 @@
+{
+  "name": "edit-profile-api",
+  "version": "1.0.0",
+  "description": "Edit Profile API using Express.js with 3-tier architecture",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "express",
+    "rest-api",
+    "3-tier-architecture",
+    "jwt",
+    "rate-limiting",
+    "joi-validation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "joi": "^17.9.2",
+    "jsonwebtoken": "^9.0.0",
+    "express-rate-limit": "^6.7.0",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
